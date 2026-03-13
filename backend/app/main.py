@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.database import init_db
-from app.routers import sessions, websocket
+from app.routers import ehrs, sessions, websocket
 from app.transcription import WhisperTranscriber
 
 logging.basicConfig(level=logging.INFO)
@@ -53,6 +53,7 @@ app.add_middleware(
 
 app.include_router(websocket.router)
 app.include_router(sessions.router)
+app.include_router(ehrs.router)
 
 
 @app.get("/health")

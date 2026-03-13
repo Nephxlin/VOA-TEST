@@ -10,6 +10,12 @@ class Settings(BaseSettings):
     WHISPER_DEVICE: str = "cpu"
     WHISPER_COMPUTE_TYPE: str = "int8"
 
+    # LLM settings for document generation
+    LLM_PROVIDER: str = "mock"  # "mock", "anthropic"
+    LLM_API_KEY: str = ""
+    LLM_MODEL: str = "claude-sonnet-4-20250514"
+    LLM_MAX_TOKENS: int = 2048
+
     model_config = {"env_prefix": "VOA_"}
 
 

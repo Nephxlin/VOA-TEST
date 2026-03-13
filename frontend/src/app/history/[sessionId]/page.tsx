@@ -37,12 +37,20 @@ export default function SessionDetailPage() {
             {session.session_id}
           </p>
         </div>
-        <Link
-          href="/history"
-          className="text-sm text-blue-600 hover:text-blue-800"
-        >
-          Voltar ao histórico
-        </Link>
+        <div className="flex gap-3">
+          <Link
+            href={`/ehrs/new?session_id=${session.session_id}`}
+            className="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700"
+          >
+            Criar Prontuário
+          </Link>
+          <Link
+            href="/history"
+            className="text-sm text-blue-600 hover:text-blue-800 flex items-center"
+          >
+            Voltar ao histórico
+          </Link>
+        </div>
       </div>
 
       <div className="grid grid-cols-2 gap-4 rounded-lg border border-gray-200 bg-white p-4 sm:grid-cols-4">

@@ -50,6 +50,8 @@ terraform/.terraform.lock.hcl
 
 # Project spec (not part of deliverable)
 PROJECT.MD
+PROJECT-2.MD
+PROJECT-3.MD
 
 # Claude
 .claude/

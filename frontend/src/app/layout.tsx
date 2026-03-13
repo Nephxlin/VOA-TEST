@@ -25,7 +25,13 @@ export default function RootLayout({
                 href="/"
                 className="text-sm text-gray-600 hover:text-gray-900"
               >
-                Gravar
+                Nova Consulta
+              </Link>
+              <Link
+                href="/ehrs"
+                className="text-sm text-gray-600 hover:text-gray-900"
+              >
+                Prontuários
               </Link>
               <Link
                 href="/history"
